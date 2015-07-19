@@ -1,3 +1,7 @@
+## 07/20/2015 ##
+### Version 4.4.5.4 ###
+  * Migrated to Guthub.
+
 ## 06/28/2015 ##
 ### Version 4.4.5.3 ###
   * third-party STUN attributes at last assigned official IANA values and moved from experimental to supported;

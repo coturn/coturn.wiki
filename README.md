@@ -1,6 +1,6 @@
 ## GENERAL INFORMATION ##
 
-[Project Downloads](http://code.google.com/p/coturn/wiki/Downloads?tm=2)
+[Project Downloads](https://github.com/coturn/coturn/wiki/Downloads)
 
 > The  **TURN Server** project contains the source code of a TURN server and
 > TURN client messaging library. Also, some extra programs	provided,  for
@@ -39,7 +39,7 @@
        $ turnserver -h
 ```
 
-[TURNSERVER WIKI PAGE](http://code.google.com/p/coturn/wiki/turnserver)
+[TURNSERVER WIKI PAGE](https://github.com/coturn/coturn/wiki/turnserver)
 
 ### turnadmin application: a TURN relay administration tool ###
 
@@ -49,7 +49,7 @@
        $ turnadmin [ -h	| --help]
 ```
 
-[TURNADMIN WIKI PAGE](http://code.google.com/p/coturn/wiki/turnadmin)
+[TURNADMIN WIKI PAGE](https://github.com/coturn/coturn/wiki/turnadmin)
 
 ### turnutils\_uclient application (for test purposes only) ###
 > It was designed to simulate multiple clients. It uses asynch IO API in  libevent to  handle  multiple  clients. A  client connects to the relay, negotiates the session, and sends	multiple  (configured  number) messages	to  the	 server	 (relay), expecting the	same number of replies. The length of the messages is configurable.   The  message is an arbitrary octet stream, but it	can be configured as a string.  The number of the messages to send is configurable.
@@ -59,7 +59,7 @@
        $ turnutils_uclient [-tSvsyhcxg] [options]	<TURN-Server-IP-address>
 ```
 
-[UCLIENT WIKI PAGE](http://code.google.com/p/coturn/wiki/turnutils_uclient)
+[UCLIENT WIKI PAGE](https://github.com/coturn/coturn/wiki/turnutils_uclient)
 
 ### turnutils\_peer  application (for test purposes ony) ###
 turnutils\_peer is a simple UDP-only echo backend server. This application is used for the test purposes only, as a '_peer_'  for the _turnutils\_uclient_ application.
@@ -69,7 +69,7 @@ turnutils\_peer is a simple UDP-only echo backend server. This application is us
        $ turnutils_peer [-v] [options]
 ```
 
-[PEER WIKI PAGE](http://code.google.com/p/coturn/wiki/turnutils_peer)
+[PEER WIKI PAGE](https://github.com/coturn/coturn/wiki/turnutils_peer)
 
 ### turnutils\_stunclient is a basic STUN client ###
 It sends a STUN request and shows the reply information.
@@ -79,7 +79,7 @@ It sends a STUN request and shows the reply information.
        $ turnutils_stunclient [options] <STUN-Server-IP-address>
 ```
 
-[STUNCLIENT WIKI PAGE](http://code.google.com/p/coturn/wiki/turnutils_stunclient)
+[STUNCLIENT WIKI PAGE](https://github.com/coturn/coturn/wiki/turnutils_stunclient)
 
 ### turnutils\_rfc5769check tests the correctness of STUN protocol ###
 It tests the protocol implementation against the test vectors predefined in RFC 5769 and prints the results of the tests on the screen.
@@ -89,7 +89,7 @@ It tests the protocol implementation against the test vectors predefined in RFC 
 $ turnutils_rfc5769check
 ```
 
-[PROTOCOL CHECK UTILITY WIKI PAGE](http://code.google.com/p/coturn/wiki/turnutils_rfc5769check)
+[PROTOCOL CHECK UTILITY WIKI PAGE](https://github.com/coturn/coturn/wiki/turnutils_rfc5769check)
 
 
 ## LIBRARIES ##
@@ -145,7 +145,7 @@ it would affect the performance.
 
 ## Performance tuning ##
 
-[Performance Optimization and Load Balance WIKI PAGE](http://code.google.com/p/coturn/wiki/turn_performance_and_load_balance)
+[Performance Optimization and Load Balance WIKI PAGE](https://github.com/coturn/coturn/wiki/turn_performance_and_load_balance)
 
 ## FILES ##
 
@@ -179,7 +179,7 @@ A REST API For Access To TURN Services draft-uberti-behave-turn-rest-00
 
 ## WEB RESOURCES ##
 
-project page: http://code.google.com/p/coturn/
+project page: https://github.com/coturn/coturn/
 
 forum: https://groups.google.com/forum/?fromgroups=#!forum/turn-server-project-rfc5766-turn-server/
 

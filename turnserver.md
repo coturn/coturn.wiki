@@ -167,7 +167,7 @@ The "white" and "black" peer IP ranges can be dynamically changed in the databas
 
 ### PERFORMACE OPTIMIZATION AND LOAD BALANCE ###
 
-[PERFORMACE OPTIMIZATION AND LOAD BALANCE WIKI PAGE](http://code.google.com/p/coturn/wiki/turn_performance_and_load_balance)
+[PERFORMACE OPTIMIZATION AND LOAD BALANCE WIKI PAGE](https://github.com/coturn/coturn/wiki/turn_performance_and_load_balance)
 
 ### WEBRTC USAGE ###
 

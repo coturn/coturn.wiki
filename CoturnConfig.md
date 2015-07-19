@@ -38,7 +38,7 @@ You will need, also, a relatively fresh OpenSSL version.
 
 We assume that you are installing the Coturn from the sources.
 
-Download the TURN server from https://code.google.com/p/coturn/wiki/Downloads. Build and install with:
+Download the TURN server from https://github.com/coturn/coturn/wiki/Downloads. Build and install with:
 
 ```
 $ tar xvfz turnserver-<...>.tar.gz

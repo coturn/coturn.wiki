@@ -1,10 +1,8 @@
-## Latest official recommended version - 4.4.5.3: ##
+## Latest official recommended version - 4.4.5.4: ##
 
-  * third-party authorization STUN attributes adjusted according to the values assigned by IANA;
-  * SQL injection security hole fixed; reported by Alex Inführ and Mario Heiderich from Cure53 (https://cure53.de/)
-  * Amazon EC2 AMI security strengthened.
+  * migrated to github.
 
-[4.4.5.3 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.4.5.3/)
+[4.4.5.4 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.4.5.4/)
 
 [Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
 
@@ -13,6 +11,14 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.4.5.3: ###
+
+  * third-party authorization STUN attributes adjusted according to the values assigned by IANA;
+  * SQL injection security hole fixed; reported by Alex Inführ and Mario Heiderich from Cure53 (https://cure53.de/)
+  * Amazon EC2 AMI security strengthened.
+
+[v4.4.5.3](http://turnserver.open-sys.org/downloads/v4.4.5.3/)
 
 ### 4.4.5.2: ###
 

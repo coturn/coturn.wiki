@@ -10,11 +10,13 @@ Coturn has multiple options and the configuration can be complex. The good thing
 
 A simple server-oriented configuration of the OS should suffice.
 
-We assume that the system used for TURN resides at a public IP address, with no firewall involved. It is possible to set up a TURN server using a cloud service like AWS, but that is beyond the scope of these instructions. The coturn project download provides an example of Amazon AWS EC2 image that is set for the cloud service.
+We assume that the system used for TURN resides at a public IP address, with no firewall involved. It is possible to set up a TURN server using a cloud service like AWS, but that is beyond the scope of these instructions. The coturn project download page provides an example of Amazon AWS EC2 image that is set for the cloud service.
 
 ## Third-party libraries ##
 
-Before installing and configuring the TURN server, the latest stable libevent library should be downloaded built and installed:
+If you are installing the coturn package in Debian, Ubuntu or Mint, or if you installing the "turnserver" port in FreeBSD, or if you are installing one of the supplied binaries in the "downloads" section of the project, then the OS and the third party packages are installed automatically. The instrudctions below are for those who are setting the TURN server from scratch.
+
+Before installing and configuring the TURN server, the latest stable libevent library should be downloaded, built and installed:
 
 ```
 $ wget https://github.com/downloads/libevent/libevent/libevent-2.0.21-stable.tar.gz
@@ -48,6 +50,8 @@ $ make install
 ```
 
 Check the INSTALL and README files with the server. They contain lots of useful information.
+
+By default, coturn uses SQLite database for users and settings. That database is automatically created (empty) when the process turnserver starts the first time.
 
 Add the long-term TURN users with the turnadmin utility. For example, this command adds user ninefinger with password youhavetoberealistic, realm north.gov, to the default sqlite database:
 
@@ -112,10 +116,10 @@ Finally, for this relatively simple case that uses a system with a single Ethern
 $ turnserver -L <public_ip_address> -a -f -r <realm-name>
 ```
 
-Or, start it as a Linux daemon with:
+Or, start it as a daemon with:
 
 ```
 $ turnserver -L <public_ip_address> -o -a -f -r <realm-name>
 ```
 
-The TURN server should now be ready to use for media relay when ICE decides that it is needed for a WebRTC connection.
+The TURN server should now be ready to be used for media relay when ICE decides that it is needed for a WebRTC connection.

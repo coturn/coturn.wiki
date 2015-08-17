@@ -50,7 +50,7 @@ The fastest database option is SQLite - because there is no inter-process or net
   1. if other processes are going to access, actively, the TURN database simultaneously with the TURN server;
   1. if the database is shared among several TURN servers.
 
-In a lean and simple setup, SQLite is the simplest and the fastest option.
+In a moderate sized setup, SQLite is the simplest and the fastest option. Also, SQLite has an extra security benefit - it cannot be accessed outside of the TURN server box.
 
 ## Network operations performance optimization ##
 

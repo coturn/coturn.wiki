@@ -61,6 +61,6 @@ Because there is no popular use case for the short-term credentials mechanism in
 
 Both rfc5766-turn-server and coturn provide telnet-based CLI admin interface. But only Coturn has web admin interface.
 
-## Coturn supports SCTP ##
+## Coturn supports 'native' SCTP ##
 
 Experimental implementation of 'native' SCTP added to the client-side communications.

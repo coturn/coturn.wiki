@@ -66,3 +66,5 @@ Both rfc5766-turn-server and coturn provide telnet-based CLI admin interface. Bu
 Experimental implementation of 'native' SCTP added to the client-side communications.
 
 ## Coturn supports RFC 7635 - third-party oAuth-based authentication ##
+
+oAuth STUN / TURN authentication reached the level of full RFC, and coturn supports the functionality.

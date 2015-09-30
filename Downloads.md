@@ -1,12 +1,8 @@
-## Latest official recommended version - 4.5.0.1: ##
+## Latest official recommended version - 4.5.0.2: ##
 
-  * multiple realms based on oAuth (third-party authorization);
-  * STUN attributes conflict resolution;
-  * SIGHUP handler fixed;
-  * error message logging improved;
-  * mongo test db files fixed.
+  * DTLS segmentation fault fixed.
 
-[4.5.0.1 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.1/)
+[4.5.0.2 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.2/)
 
 [Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
 
@@ -15,6 +11,16 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.1: ###
+
+  * multiple realms based on oAuth (third-party authorization);
+  * STUN attributes conflict resolution;
+  * SIGHUP handler fixed;
+  * error message logging improved;
+  * mongo test db files fixed.
+
+[v4.5.0.1](http://turnserver.open-sys.org/downloads/v4.5.0.1/)
 
 ### 4.4.5.4: ###
 

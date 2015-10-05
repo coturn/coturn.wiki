@@ -8,6 +8,10 @@
 
 [Backup Downloads Page](http://coturn.net/turnserver/)
 
+[Debian package](https://packages.qa.debian.org/c/coturn.html)
+
+[FreeBSD port](http://svnweb.freebsd.org/ports/head/net/turnserver/)
+
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##

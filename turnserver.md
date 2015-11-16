@@ -18,7 +18,6 @@
   * **--oauth** Support oAuth authentication, as in the RFC 7635. The oAuth keys must be stored in the database, and handled by an external program. The TURN server expects the keys to be present in the database, and the TURN server does not handle the keys by itself. In the specs document, section 4.1, several key-management schemes are proposed and to be followed by the external key-management program.
   * **--dh566**	Use 566 bits DH TLS key. Default size of the key is 1066.
   * **--dh2066**	Use 2066 bits DH TLS key. Default size of the key is 1066.
-  * **--no-sslv3**  Do not allow SSLv3 protocol.
   * **--no-tlsv1**  Do not allow TLSv1 protocol.
   * **--no-tlsv1\_1**  Do not allow TLSv1.1 protocol.
   * **--no-tlsv1\_2**  Do not allow TLSv1.2 protocol.

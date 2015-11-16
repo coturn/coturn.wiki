@@ -1,8 +1,16 @@
-## Latest official recommended version - 4.5.0.2: ##
+## Latest official recommended version - 4.5.0.3: ##
 
-  * DTLS segmentation fault fixed.
+  * SSLv3 support removed. That provides extra security and
+	compatibility with OpenSSL distributions or clones
+	that does not support SSLv3 (like LibreSSL 2.3.0).
+	This fix is required for fresh FreeBSD and for Debian unstable.
+  * Compilation and configuration cleaning.
+  * Fix for non-interactive shells.
+  * RPM: Fixed mongo-c-driver include path (by Sergey Safarov).
+  * RPM: Fixed startup daemon as non root user (by Sergey Safarov).
+  * RPM: Systemd optimized for high-volume network traffic (by Sergey Safarov).
 
-[4.5.0.2 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.2/)
+[4.5.0.3 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.3/)
 
 [Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
 
@@ -15,6 +23,12 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.2: ###
+
+  * DTLS segmentation fault fixed.
+
+[v4.5.0.2](http://turnserver.open-sys.org/downloads/v4.5.0.2/)
 
 ### 4.5.0.1: ###
 

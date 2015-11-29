@@ -48,7 +48,7 @@ When an unreliable protocol is used for the client-TURN-server communications (U
   * **-z** `<number>`     Per-session packet interval in milliseconds (default is 20 ms).
   * **-u** `<user>`     STUN/TURN username.
   * **-w** `<password>`     STUN/TURN user password.
-  * **-W** `<secret>`     TURN REST API secret. Is not compatible with -A flag.
+  * **-W** `<secret>`     TURN REST API secret. The "plain text" secret e.g. "north" that is in the stored in the value column of the turn_secret table in the database if dynamic, or the static-auth-secret value set in the configuration file if using static.
   * **-C** `<symbol>`     This is the timestamp/username separator symbol (character) in TURN REST API. The default value is ':'.
   * **-F** `<cipher-suite>`   Cipher suite for TLS/DTLS. Default value is DEFAULT.
   * **-o** `<origin>` the ORIGIN STUN attribute value.

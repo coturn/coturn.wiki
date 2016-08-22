@@ -1,16 +1,15 @@
-## Latest official recommended version - 4.5.0.3: ##
+## Latest official recommended version - 4.5.0.4: ##
 
-  * SSLv3 support removed. That provides extra security and
-	compatibility with OpenSSL distributions or clones
-	that do not support SSLv3 (like LibreSSL 2.3.0).
-	This fix is required for fresh FreeBSD and for Debian unstable.
-  * Compilation and configuration cleaning.
-  * Fix for non-interactive shells.
-  * RPM: Fixed mongo-c-driver include path (by Sergey Safarov).
-  * RPM: Fixed startup daemon as non root user (by Sergey Safarov).
-  * RPM: Systemd optimized for high-volume network traffic (by Sergey Safarov).
+  * OpenSSL 1.1.0 support added.
+  * CentOS 7 installation updated.
+  * hiredis and mongo compilation configuration fixed
+	(fix provided by Harsha Bellur).
+  * RPM: Systemd optimization.
+  * REST API option fixed.
+  * Thread creation error handling fixed.
+  * Issue #36 fixed.
 
-[4.5.0.3 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.3/)
+[4.5.0.4 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.4/)
 
 [Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
 
@@ -23,6 +22,20 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.3: ###
+
+  * SSLv3 support removed. That provides extra security and
+	compatibility with OpenSSL distributions or clones
+	that do not support SSLv3 (like LibreSSL 2.3.0).
+	This fix is required for fresh FreeBSD and for Debian unstable.
+  * Compilation and configuration cleaning.
+  * Fix for non-interactive shells.
+  * RPM: Fixed mongo-c-driver include path (by Sergey Safarov).
+  * RPM: Fixed startup daemon as non root user (by Sergey Safarov).
+  * RPM: Systemd optimized for high-volume network traffic (by Sergey Safarov).
+
+[v4.5.0.3](http://turnserver.open-sys.org/downloads/v4.5.0.3/)
 
 ### 4.5.0.2: ###
 

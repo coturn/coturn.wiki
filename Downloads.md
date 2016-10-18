@@ -1,15 +1,13 @@
-## Latest official recommended version - 4.5.0.4: ##
+## Latest official recommended version - 4.5.0.5: ##
 
-  * OpenSSL 1.1.0 support added.
-  * CentOS 7 installation updated.
-  * hiredis and mongo compilation configuration fixed
-	(fix provided by Harsha Bellur).
-  * RPM: Systemd optimization.
-  * REST API option fixed.
-  * Thread creation error handling fixed.
-  * Issue #36 fixed.
+  * Typos in the text fixed.
+  * LibreSSL compatibility fixed.
+  * "read_timeout" option support for MySQL.
+  * new NAT behavior discovery utilty. 
+  * new OAuth access_token encrypt/decrypt utilty.
+  * improved configurability: added parameters for allocate, channel and permission lifetimes (by Richard Garnier).
 
-[4.5.0.4 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.4/)
+[4.5.0.5 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.5/)
 
 [Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
 
@@ -22,6 +20,19 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.4: ###
+
+  * OpenSSL 1.1.0 support added.
+  * CentOS 7 installation updated.
+  * hiredis and mongo compilation configuration fixed
+	(fix provided by Harsha Bellur).
+  * RPM: Systemd optimization.
+  * REST API option fixed.
+  * Thread creation error handling fixed.
+  * Issue #36 fixed.
+
+[v4.5.0.4](http://turnserver.open-sys.org/downloads/v4.5.0.4/)
 
 ### 4.5.0.3: ###
 

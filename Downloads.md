@@ -1,13 +1,11 @@
-## Latest official recommended version - 4.5.0.5: ##
+## Latest official recommended version - 4.5.0.6: ##
 
   * Typos in the text fixed.
-  * LibreSSL compatibility fixed.
-  * "read_timeout" option support for MySQL.
-  * new NAT behavior discovery utilty. 
-  * new OAuth access_token encrypt/decrypt utilty.
-  * improved configurability: added parameters for allocate, channel and permission lifetimes (by Richard Garnier).
+  * TLS1.2 support fixed.
+  * uclient minor performance tweak.
+  * Issue #113 (BoringSSL compatibility) fixed (by David Benjamin).
 
-[4.5.0.5 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.5/)
+[4.5.0.6 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.6/)
 
 [Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
 
@@ -20,6 +18,17 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.5: ###
+
+  * Typos in the text fixed.
+  * LibreSSL compatibility fixed.
+  * "read_timeout" option support for MySQL.
+  * new NAT behavior discovery utilty. 
+  * new OAuth access_token encrypt/decrypt utilty.
+  * improved configurability: added parameters for allocate, channel and permission lifetimes (by Richard Garnier).
+
+[v4.5.0.5](http://turnserver.open-sys.org/downloads/v4.5.0.5/)
 
 ### 4.5.0.4: ###
 

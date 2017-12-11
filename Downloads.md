@@ -3,7 +3,7 @@
 
   * Misc security and functionality improvements.
 
-[4.5.0.7 Version Downloads (full source and platform builds)](http://coturn.net/v4.5.0.7/)
+[4.5.0.7 Version Downloads (full source and platform builds)](http://coturn.net/turnserver/v4.5.0.7/)
 
 [Main Downloads Page (with all recent versions)](http://coturn.net/turnserver/)
 

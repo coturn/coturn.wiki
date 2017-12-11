@@ -1,15 +1,13 @@
-## Latest official recommended version - 4.5.0.6: ##
 
-  * Typos in the text fixed.
-  * TLS1.2 support fixed.
-  * uclient minor performance tweak.
-  * Issue #113 (BoringSSL compatibility) fixed (by David Benjamin).
+## Latest official recommended version - 4.5.0.7: ##
 
-[4.5.0.6 Version Downloads (full source and platform builds)](http://turnserver.open-sys.org/downloads/v4.5.0.6/)
+  * Misc security and functionality improvements.
 
-[Main Downloads Page (with all recent versions)](http://turnserver.open-sys.org/downloads/)
+[4.5.0.7 Version Downloads (full source and platform builds)](http://coturn.net/v4.5.0.7/)
 
-[Backup Downloads Page](http://coturn.net/turnserver/)
+[Main Downloads Page (with all recent versions)](http://coturn.net/turnserver/)
+
+[Backup Downloads Page](http://turnserver.open-sys.org/downloads/)
 
 [Debian package](https://packages.qa.debian.org/c/coturn.html)
 
@@ -18,6 +16,15 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.6: ###
+
+  * Typos in the text fixed.
+  * TLS1.2 support fixed.
+  * uclient minor performance tweak.
+  * Issue #113 (BoringSSL compatibility) fixed (by David Benjamin).
+
+[4.5.0.6](http://turnserver.open-sys.org/downloads/v4.5.0.6/)
 
 ### 4.5.0.5: ###
 

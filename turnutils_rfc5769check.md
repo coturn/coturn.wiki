@@ -5,3 +5,5 @@ It tests the protocol implementation against the test vectors predefined in RFC 
 ```
 $ turnutils_rfc5769check
 ```
+### Compile it from source: ###
+*Be aware that this utility is not installed by default. You should compile it from the source!!*

@@ -5,11 +5,16 @@
   * to avoid warnings add compiler comment hint to fallthrough
   * reload-tls-certs PR#236 (by Arne Georg Gisnås Gleditsch)
   * minor fixes PR#223 (by Pavel Kretov)
+
 	  move rm Makefile to distclean
+
 	  list all phony targets
+
   * Fix typo PR#253 (by Orsiris de Jong)
   * Fix stuck IPv6 connections. (issue #217)
+
 	  THX to damencho, vol4iniche
+
   * Spelling fixes.
   * Add a warning if --lt-cred-mech and --use-auth-secret both presents.
   * Revert "Add the realm parameter in the example config file (by Domenico)"
@@ -25,7 +30,9 @@
   * Fix --prod pointer bug
   * Fix auth server thread detach race (by weishuyin)
   * New Feature: Add -K --keep-address-family 
+
 	  Be aware if you enable it, then it breaks rfc6156 section 4.2 (default IPv4 family fallback)
+
   * Fix dtls double free crash
 
 [4.5.0.8 Version Downloads (full source and platform builds)](http://coturn.net/turnserver/v4.5.0.8/)

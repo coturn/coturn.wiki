@@ -1,9 +1,34 @@
 
-## Latest official recommended version - 4.5.0.7: ##
+## Latest official recommended version - 4.5.0.8: ##
 
-  * Misc security and functionality improvements.
+  * Travis CI integration
+  * to avoid warnings add compiler comment hint to fallthrough
+  * reload-tls-certs PR#236 (by Arne Georg Gisnås Gleditsch)
+  * minor fixes PR#223 (by Pavel Kretov)
+	  move rm Makefile to distclean
+	  list all phony targets
+  * Fix typo PR#253 (by Orsiris de Jong)
+  * Fix stuck IPv6 connections. (issue #217)
+	  THX to damencho, vol4iniche
+  * Spelling fixes.
+  * Add a warning if --lt-cred-mech and --use-auth-secret both presents.
+  * Revert "Add the realm parameter in the example config file (by Domenico)"
+  * Fix for Verbose config file option -v cli option override
+  * Add a Notice to config about realm default value is the domain name.
+  * Update total allocation usage on client shutdown
+  * Fix total and user quota mix-up
+  * Fixed typos in postinstall.txt (by Prashanth Rajaram)
+  * MySQL password encryption (by Mustafa Bingül & Erdem Duman)
+  * Do not write to log before logging configuration is read from a config file (by eiver)
+  * Add more explanation on use-auth-secret / REST in example config (by Krithin Sitaram)
+  * Add a Warning if lines in config file ends with semicolon (by heyheyjc)
+  * Fix --prod pointer bug
+  * Fix auth server thread detach race (by weishuyin)
+  * New Feature: Add -K --keep-address-family 
+	  Be aware if you enable it, then it breaks rfc6156 section 4.2 (default IPv4 family fallback)
+  * Fix dtls double free crash
 
-[4.5.0.7 Version Downloads (full source and platform builds)](http://coturn.net/turnserver/v4.5.0.7/)
+[4.5.0.8 Version Downloads (full source and platform builds)](http://coturn.net/turnserver/v4.5.0.8/)
 
 [Main Downloads Page (with all recent versions)](http://coturn.net/turnserver/)
 
@@ -16,6 +41,12 @@
 [Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
 
 ## Older versions ##
+
+### 4.5.0.7: ###
+
+  * Misc security and functionality improvements.
+
+[4.5.0.7](http://coturn.net/turnserver/v4.5.0.7/)
 
 ### 4.5.0.6: ###
 

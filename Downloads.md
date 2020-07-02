@@ -1,5 +1,37 @@
 
-## Latest official recommended version - 4.5.1.2: ##
+## Latest official recommended version - 4.5.1.3: ##
+
+  * merge PR #575: (by osterik)
+		* fix rpm packaging
+  * merge PR #576: (by osterik)
+                * tell tar to not include the metadata into release
+  * merge PR #574: (by DevRockstarZ)
+                * change Docker turnserver.conf to latest turnserver.conf
+  * merge PR #566: (by bpcurse)
+                * Remove reference to SSLv3
+  * merge PR #579: (by islamoglus)
+                *Ignore MD5 for BoringSSL
+  * merge PR #577: (by osterik)
+                *build RPM from local folder instead of git repo
+  * Fix for CVE-2020-4067
+                * STUN response buffer not initialized properly
+                * The issue found and reported #583 by Felix Dörre all credits belongs to him.
+
+[4.5.1.3 Version Downloads](http://coturn.net/turnserver/v4.5.1.3/)
+
+[Main Downloads Page (with all versions)](http://coturn.net/turnserver/)
+
+[Backup Downloads Page](http://turnserver.open-sys.org/downloads/)
+
+[Debian package](https://packages.qa.debian.org/c/coturn.html)
+
+[FreeBSD port](http://svnweb.freebsd.org/ports/head/net/turnserver/)
+
+[Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
+
+## Older versions ##
+
+### 4.5.1.2: ###
 
   * merge regression fix: (by Mathieu Brunot)
 		* Do not display empty CLI passwd alert if CLI is not enabled
@@ -61,19 +93,7 @@
   * merge PR #513 remove trailing spaces from READMEs (by paulmenzel)
   * merge PR #525 add flags to disable periodic use of dynamic tables (by gfodor)
 
-[4.5.1.2 Version Downloads](http://coturn.net/turnserver/v4.5.1.2/)
-
-[Main Downloads Page (with all versions)](http://coturn.net/turnserver/)
-
-[Backup Downloads Page](http://turnserver.open-sys.org/downloads/)
-
-[Debian package](https://packages.qa.debian.org/c/coturn.html)
-
-[FreeBSD port](http://svnweb.freebsd.org/ports/head/net/turnserver/)
-
-[Extra Docs ](http://turnserver.open-sys.org/downloads/extradocs/)
-
-## Older versions ##
+[4.5.1.2](http://coturn.net/turnserver/v4.5.1.2/)
 
 ### 4.5.0.8: ###
 

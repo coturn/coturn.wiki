@@ -31,7 +31,12 @@
   * **--no-stdout-log** Flag to prevent stdout log messages. By default, all log messages are going to both stdout and to the configured log. With this option everything will be going to the configured log file only (unless the log file itself is stdout).
   * **--syslog** Flag to redirect everything into the system log (syslog).
   * **--simple-log** This flag means that no log file rollover will be used, and the log file name will be constructed as-is, without PID and date appendage. This option can be used, for example, together with logrotate tool.
-  * **--no-loopback-peers** Disallow peers on the loopback addresses (127.x.x.x and ::1).
+  * ~~**--no-loopback-peers** Disallow peers on the loopback addresses (127.x.x.x and ::1).~~
+  * **--allow-loopback-peers**	Allow peers on the loopback addresses (127.x.x.x and ::1).
+             Allow it only for testing in a development environment!
+             In production it adds a possible security vulnerability,
+             and so due to security reasons, it is not allowed
+             using it together with empty cli-password.
   * **--no-multicast-peers** Disallow peers on well-known broadcast addresses (224.0.0.0 and above, and `FFXX:*`).
   * **--udp-self-balance** (_recommended for older Linuxes only_) balance the UDP traffic among the aux endpoints (for clients supporting 300 ALTERNATE-SERVER response). See **--aux-server** option.
   * **--secure-stun**	Require authentication of the STUN Binding request. By default, the clients are allowed anonymous access to the STUN Binding functionality.

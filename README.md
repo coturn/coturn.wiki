@@ -1,3 +1,5 @@
+# This WIKI is outdated and will be removed soon!! Please check the source for more recent documentation: https://github.com/coturn/coturn #
+
 ## GENERAL INFORMATION ##
 
 [Project Downloads](https://github.com/coturn/coturn/wiki/Downloads)

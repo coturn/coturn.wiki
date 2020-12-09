@@ -1,3 +1,5 @@
+# The WIKI is outdated and will be removed soon!! Please check the source for more recent documentation: https://github.com/coturn/coturn #
+
 ## 07/20/2015 ##
 ### Version 4.4.5.4 ###
   * Migrated to Guthub.

@@ -1,4 +1,4 @@
-# The WIKI is outdated and will be removed soon!! Please check the source for more recent documentation: https://github.com/coturn/coturn #
+# This WIKI is outdated and will be removed soon!! Please check the source for more recent documentation: https://github.com/coturn/coturn #
 
 ## turnutils\_stunclient is a basic STUN client ##
 It sends a "new" STUN RFC 5389 request (over UDP) and shows the reply information.

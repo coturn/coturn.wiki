@@ -16,7 +16,7 @@
   * **-f,** **--fingerprint** Use fingerprints in the TURN messages. If an incoming request contains fingerprint, then TURN server will always add fingerprints to the messages in this session, regardless of the per-server setting.
   * **-a,** **--lt-cred-mech** Use long-term credentials mechanism (this one you need for WebRTC usage).
   * **-z,** **--no-auth** Do not use any credentials mechanism, allow anonymous access. Opposite to **-a** and **-A** options.
-  * **--use-auth-secret** TURN REST API flag. Flag that sets a special WebRTC authorization option that is based upon authentication secret. This feature purpose is to support "TURN Server REST API" as described in TURNServerRESTAPI.pdf in the docs. This option is used with long-term credentials mechanism.
+  * **--use-auth-secret** TURN REST API flag. Flag that sets a special WebRTC authorization option that is based upon authentication secret. This feature purpose is to support "TURN Server REST API" as described in [TURN REST API](https://github.com/coturn/coturn/blob/master/README.turnserver#L679) in the docs. This option is used with long-term credentials mechanism.
   * **--oauth** Support oAuth authentication, as in the RFC 7635. The oAuth keys must be stored in the database, and handled by an external program. The TURN server expects the keys to be present in the database, and the TURN server does not handle the keys by itself. In the specs document, section 4.1, several key-management schemes are proposed and to be followed by the external key-management program.
   * **--dh566**	Use 566 bits DH TLS key. Default size of the key is 1066.
   * **--dh2066**	Use 2066 bits DH TLS key. Default size of the key is 1066.
